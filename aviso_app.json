@@ -1,0 +1,10 @@
+{
+  "ativo": true,
+  "id": "mudanca-fase1",
+  "titulo": "📢 Aviso importante sobre o app",
+  "texto": "Por um problema de verificação da minha conta de desenvolvedor no Google, o app pode sair da Play Store a partir de 11/01 por algumas semanas, até a nova versão ficar pronta.\n\nFique tranquilo: o app continua funcionando no seu celular. Não desinstale.\n\nAssinantes: o tempo que você já pagou está garantido e continua valendo na nova versão. Toque abaixo para ver seu código de assinante e salvar um backup das suas apostas.",
+  "link_texto": "",
+  "link": "",
+  "mostrar_transferencia": true,
+  "dialogo": true
+}
